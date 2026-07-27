@@ -5,7 +5,7 @@ import { gsap, useGSAP } from "@/lib/gsap";
 
 const MARQUEE_ITEMS = [
   "MONOPLAY", "200+ GAMES", "BOARD GAMES", "CARD NIGHT", "STRATEGY",
-  "PARTY GAMES", "COFFEE & DICE", "CAIRO", "GAME ON",
+  "CAIRO", "GAME ON",
 ];
 
 const DOT_COLORS = ["bg-accent", "bg-primary", "bg-sky"];
