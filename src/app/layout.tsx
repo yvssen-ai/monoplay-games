@@ -1,0 +1,51 @@
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+import { Inter, Baloo_2, Press_Start_2P } from "next/font/google";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const display = Baloo_2({
+  weight: "variable",
+  subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const pixel = Press_Start_2P({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-pixel",
+  display: "swap",
+  preload: false,
+});
+
+export const metadata: Metadata = {
+  title: "Monoplay | Board Games Cafe, Egypt",
+  description:
+    "Egypt's first board games cafe. 200+ games, great coffee, and unforgettable game nights across Cairo — Almaza City Centre, Mall of Egypt, The Yard El Rehab & Grip 'N Climb CFC.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  themeColor: "#000000",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className={`${inter.variable} ${display.variable} ${pixel.variable}`}>
+      <body className="font-body antialiased phone-shell-backdrop">
+        <div className="phone-shell">{children}</div>
+      </body>
+    </html>
+  );
+}
