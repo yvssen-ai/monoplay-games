@@ -4,7 +4,6 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import LoadingScreen from "@/components/LoadingScreen";
 import PlayEatRepeat from "@/components/PlayEatRepeat";
-import Marquee from "@/components/Marquee";
 import About from "@/components/About";
 import FeaturedGames from "@/components/FeaturedGames";
 import MenuSection from "@/components/MenuSection";
@@ -19,7 +18,6 @@ export default function Home() {
       <Navbar />
       <Hero />
       <PlayEatRepeat />
-      <Marquee />
 
       <About />
       <FeaturedGames />
